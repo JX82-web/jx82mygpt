@@ -2,17 +2,17 @@
 
 <details><summary>README (Click me to expands)</summary>
 
-- [x]  _impostazioni e setub da seguire per configurare al meglio il progetto_
-- [x]  _PER NVIDIA 5070 TI 32 GB RAM (DDR4/DDR5), RYZON 7 5800X/5800X3D_
-- [X]  _APRI OLLAMA DALL'ICONA IN BASSO A DESTRA VICINO L'OROLOGIO (SE GIA AVVIATA), CLI DESTRO E SELEZIONA SETTING._
-- [X]  _PORT IL CONTET-LENGHT A 32K (TRASINA LA BARRA CON IL CORSORE VERSO DESTRA FINO A 32K)_
-- [X]  _SALVA E RIAVVIA OLLAMA_
-- [X]  _PER CHI A GIA SCARICATO IL SORGENTE AUMENTARE LA TEMPERATURA DA TEMPERATURE 0.1 A 0.6_
-- [X]  _VAI SU OPTIONS E AUMENTA DA:8192  -> A: 32768_
-- [x]  _Nuova integrazione con API Gemini Gratuite (Gemini flash 3.5 lite), e comandi utili_
-- [x]  _export GEMINI_API_KEY='LA TUA CHIAVE API' e poi verifica la chiave con echo $GEMINI_API_KEY_
-- [x]  _Lancia il programma con ./jx82gpt -a ./jx82gpt -a -provider gemini -m "gemini-3.5-flash-lite" -i
-- [x]  _Di default usa gia il modello  gemini flash lite 3.5 puoi anche lanciare il comando con: ./jx82gpt -a -provider gemini -i per la modalita interctive.
+- [x]  *impostazioni e setup da seguire per configurare al meglio il progetto*
+- [x]  *PER NVIDIA 5070 TI 32 GB RAM (DDR4/DDR5), RYZON 7 5800X/5800X3D*
+- [X]  *APRI OLLAMA DALL'ICONA IN BASSO A DESTRA VICINO L'OROLOGIO (SE GIA AVVIATA), CLI DESTRO E SELEZIONA SETTING.*
+- [X]  *PORT IL CONTET-LENGHT A 32K (TRASINA LA BARRA CON IL CORSORE VERSO DESTRA FINO A 32K)*
+- [X]  *SALVA E RIAVVIA OLLAMA*
+- [X]  *PER CHI A GIA SCARICATO IL SORGENTE AUMENTARE LA TEMPERATURA DA TEMPERATURE 0.1 A 0.6*
+- [X]  *VAI SU OPTIONS E AUMENTA DA:8192  -> A: 32768*
+- [x]  *Nuova integrazione con API Gemini Gratuite (Gemini flash 3.5 lite), e comandi utili*
+- [x]  *export GEMINI_API_KEY='LA TUA CHIAVE API' e poi verifica la chiave con echo $GEMINI_API_KEY*
+- [x]  *Lancia il programma con ./jx82gpt -a ./jx82gpt -a -provider gemini -m "gemini-3.5-flash-lite" -i*
+- [x]  *Di default usa gia il modello  gemini flash lite 3.5 puoi anche lanciare il comando con: ./jx82gpt -a -provider gemini -i per la modalita interctive.*
 
 </details>
 
