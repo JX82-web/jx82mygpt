@@ -1,6 +1,6 @@
 # 🚀 jx82mygpt - Cybersecurity AI Agent CLI
 
-<detail><h3><summaary>README</summaary></h3>
+<details><summaary>README</summaary>
 
 - [x]  _impostazioni e setub da seguire per configurare al meglio il progetto_
 - [x]  _PER NVIDIA 5070 TI 32 GB RAM (DDR4/DDR5), RYZON 7 5800X/5800X3D_
@@ -14,7 +14,7 @@
 - [x]  _Lancia il programma con ./jx82gpt -a ./jx82gpt -a -provider gemini -m "gemini-3.5-flash-lite" -i
 - [x]  _Di default usa gia il modello  gemini flash lite 3.5 puoi anche lanciare il comando con: ./jx82gpt -a -provider gemini -i per la modalita interctive.
 
-</detail>
+</details>
 
 
 ---
