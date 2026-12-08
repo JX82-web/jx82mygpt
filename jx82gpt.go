@@ -268,7 +268,7 @@ func defaultConfig() *Config {
 	return &Config{
 		Provider:        "ollama",
 		Model:           defaultOllamaModel,
-		OllamaURL:       "http://192.168.236.1:11434",
+		OllamaURL:       "http://127.0.0.1:11434",
 		Temperature:     0.6,
 		TimeoutSeconds:  600,
 		ShellTimeoutSec: 300,
