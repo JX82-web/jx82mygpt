@@ -1,9 +1,10 @@
 # 🚀 jx82mygpt - Cybersecurity AI Agent CLI
 
 <details><summary>README (Click me to expands)</summary>
-- [x] **Per la modalita integrata con ollama da windows per prestazioni superiori cambiare l'indirizzo di ollama attraverso la variabile di ambienmte
-- [x] **ES; da 127.0.0.1 a 0.0.0.0, e cambiare anche la funzione OllamaURL: "http://127.0.0.1:11434", con il vostro indirizzo kali.
-- [x] *ES indirizzo kali: 192.168.1.1:11434, nel sorgente di default e 127.0.0.1 alla riga 271
+
+- [x] **Per la modalita integrata con ollama da windows per prestazioni superiori cambiare l'indirizzo di ollama attraverso la variabile di ambienmte**
+- [x] **ES; da 127.0.0.1 a 0.0.0.0, e cambiare anche la funzione OllamaURL: "http://127.0.0.1:11434", con il vostro indirizzo kali.**
+- [x] *ES indirizzo kali: 192.168.1.1:11434, nel sorgente di default e 127.0.0.1 alla riga 271*
 - [x]  *impostazioni e setup da seguire per configurare al meglio il progetto*
 - [x]  *PER NVIDIA 5070 TI (16 GB VRAM), 32 GB RAM (DDR4/DDR5), RYZON 7 5800X/5800X3D*
 - [X]  *APRI OLLAMA DALL'ICONA IN BASSO A DESTRA VICINO L'OROLOGIO (SE GIA AVVIATA), CLICK DESTRO E SELEZIONA SETTING.*
